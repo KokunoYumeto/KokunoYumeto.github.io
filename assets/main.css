@@ -1,0 +1,6 @@
+
+h1 { margin-bottom: .2rem; } p.lead { margin-top: .2rem; } ul.items { list-style: none; padding: 0; margin: .3rem 0 0; }
+ul.items li { margin: .75rem 0; } ul.items .t { font-weight: 600; } ul.items .d { display: block; font-size: .97rem; }
+form.find { display: flex; gap: .5rem; margin: 1rem 0; } form.find input { flex: 1; font: inherit; padding: .35rem .6rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg); color: var(--fg); }
+form.find button { font: 15px system-ui, sans-serif; padding: .35rem .9rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--box); color: var(--fg); cursor: pointer; }
+nav.jump { font: 14.5px/1.6 system-ui, sans-serif; } nav.jump a { margin-right: 1rem; white-space: nowrap; }

@@ -43,3 +43,6 @@ td, th { border: 1px solid var(--rule); padding: .2rem .5rem; }
 /* Pagefind's interface sets its own colours on its element: given ours, in light and dark */
 body .pagefind-ui { --pagefind-ui-text: var(--fg); --pagefind-ui-background: var(--bg); --pagefind-ui-border: var(--rule);
   --pagefind-ui-primary: var(--link); --pagefind-ui-tag: var(--box); font-family: system-ui, sans-serif; }
+details.checks { font: 13.5px/1.5 system-ui, sans-serif; color: var(--muted); margin: .1rem 0 .3rem; }
+details.checks summary { cursor: pointer; width: max-content; max-width: 100%; }
+details.checks li { margin: .25rem 0; overflow-wrap: anywhere; } details.checks ul { padding-left: 1.1rem; margin: .3rem 0; }
